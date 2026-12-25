@@ -1,4 +1,8 @@
 {
-  "version": "0.0.0",
-  "note": "Nessun aggiornamento pubblicato ancora."
+  "version": "1.9.0",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.9.0.zip",
+  "sha256": "656954a8e824bad4c84da767209af43686857c4da6a1cdff6a4d4a4bc3b2cafa",
+  "minNative": "1.8.0",
+  "publishedAt": "2026-12-25T17:13:05Z",
+  "commit": "3a2c0d4"
 }
