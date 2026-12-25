@@ -1,9 +1,9 @@
 {
-  "version": "1.10.0",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.10.0.zip",
-  "sha256": "95dd303a7d0f00533d0237e9a41a9b60391e7f713b1d2d26ed938dc8f1c00ae3",
+  "version": "1.10.1",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.10.1.zip",
+  "sha256": "3c1ddbbe74a5d63d6e4bd05279984923383189225cf672331478981fb6ed13cb",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-25T19:15:27Z",
-  "commit": "c9fc0f6",
-  "notes": ["57 obiettivi: 36 nuovi e più difficili", "Divisi per categoria: bronzo, argento, oro e leggenda", "5 nuovi obiettivi segreti da scoprire"]
+  "publishedAt": "2026-12-25T20:12:10Z",
+  "commit": "005bc47",
+  "notes": ["Obiettivi: riquadri tutti uguali, niente testo fuori dallo schermo", "Gli aggiornamenti si vedono anche riaprendo l'app dalle recenti"]
 }
