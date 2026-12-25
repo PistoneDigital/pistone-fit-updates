@@ -1,9 +1,9 @@
 {
-  "version": "1.9.1",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.9.1.zip",
-  "sha256": "483a08a16ff38359331fbdf5c5eda7453459d19d0c5f0dda02619e2f3407b6c4",
+  "version": "1.10.0",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.10.0.zip",
+  "sha256": "95dd303a7d0f00533d0237e9a41a9b60391e7f713b1d2d26ed938dc8f1c00ae3",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-25T17:57:09Z",
-  "commit": "b192e24",
-  "notes": ["Aggiornamenti più chiari: tasto AGGIORNA ORA", "▶ Come si fa con video brevi su tutti gli esercizi", "Superserie con icone A e B e testi in ordine", "Scheda 3.3 pronta: parte l'11 gennaio"]
+  "publishedAt": "2026-12-25T19:15:27Z",
+  "commit": "c9fc0f6",
+  "notes": ["57 obiettivi: 36 nuovi e più difficili", "Divisi per categoria: bronzo, argento, oro e leggenda", "5 nuovi obiettivi segreti da scoprire"]
 }
