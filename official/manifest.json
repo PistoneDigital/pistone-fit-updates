@@ -1,9 +1,9 @@
 {
-  "version": "1.11.0",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.11.0.zip",
-  "sha256": "618eda10311d9e98f793d2e310ec389803a14af1785c1a176c017577c6495317",
+  "version": "1.12.0",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.12.0.zip",
+  "sha256": "039791e74b36dbb6bbce24c9ee6ff80b766b08ac58c3f7183e9c966575f35b42",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-25T21:46:26Z",
-  "commit": "f22bb02",
-  "notes": ["Nuove card esercizio «Arena»: figura grande e nome in copertina", "Serie su una linea che si riempie, con la serie da fare evidenziata (ORA)", "Recupero: chiudendo il timer, il conto alla rovescia continua nel pulsante RECUPERO", "Esercizi completati con la loro figura", "Grafica adattata a tutti i telefoni Android, dai più piccoli ai tablet"]
+  "publishedAt": "2026-12-26T00:13:36Z",
+  "commit": "8adcd6c",
+  "notes": ["Pistone FIT pronta per un secondo telefono: primo avvio con profilo e schede personali", "Le schede possono avere anche 3 giorni a settimana", "Leg Curl: video «Come si fa» della versione da sdraiati", "Impostazioni: nome della scheda sempre leggibile, anche con il testo grande"]
 }
