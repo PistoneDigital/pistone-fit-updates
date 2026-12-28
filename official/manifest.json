@@ -1,9 +1,9 @@
 {
-  "version": "1.12.1",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.12.1.zip",
-  "sha256": "5e80cf4d6e46e4762f6cba9b398eb6420fd89cdaa1ba86d80d8b041c23ec87ac",
+  "version": "1.13.0",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.13.0.zip",
+  "sha256": "7306093ef66c74e5d9ff84ab238d7ef1609da2f3cff02082b44fec59217457fa",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-28T17:39:31Z",
-  "commit": "e08cf31",
-  "notes": ["Ultima serie: scegli le ripetizioni e premi OK, poi l'app passa all'esercizio successivo", "Rematore Machine Petto Appoggiato: video «Come si fa» alla macchina"]
+  "publishedAt": "2026-12-28T18:33:11Z",
+  "commit": "b7b4d33",
+  "notes": ["Recupero anche a telefono bloccato: il conto alla rovescia è nella notifica e nella barra in alto", "A fine recupero vibrazione, suono e «Recupero finito · tocca a te» anche se usi un'altra app", "Impostazioni: «AVVISI RECUPERO» con il pulsante PROVA"]
 }
