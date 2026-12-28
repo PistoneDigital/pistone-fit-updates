@@ -1,9 +1,9 @@
 {
-  "version": "1.12.0",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.12.0.zip",
-  "sha256": "039791e74b36dbb6bbce24c9ee6ff80b766b08ac58c3f7183e9c966575f35b42",
+  "version": "1.12.1",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.12.1.zip",
+  "sha256": "5e80cf4d6e46e4762f6cba9b398eb6420fd89cdaa1ba86d80d8b041c23ec87ac",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-26T00:13:36Z",
-  "commit": "8adcd6c",
-  "notes": ["Pistone FIT pronta per un secondo telefono: primo avvio con profilo e schede personali", "Le schede possono avere anche 3 giorni a settimana", "Leg Curl: video «Come si fa» della versione da sdraiati", "Impostazioni: nome della scheda sempre leggibile, anche con il testo grande"]
+  "publishedAt": "2026-12-28T17:39:31Z",
+  "commit": "e08cf31",
+  "notes": ["Ultima serie: scegli le ripetizioni e premi OK, poi l'app passa all'esercizio successivo", "Rematore Machine Petto Appoggiato: video «Come si fa» alla macchina"]
 }
