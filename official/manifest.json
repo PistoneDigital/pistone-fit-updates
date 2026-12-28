@@ -1,9 +1,9 @@
 {
-  "version": "1.13.0",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.13.0.zip",
-  "sha256": "7306093ef66c74e5d9ff84ab238d7ef1609da2f3cff02082b44fec59217457fa",
+  "version": "1.13.1",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.13.1.zip",
+  "sha256": "9bf20c046117e598cf108be7c1feb8621a810b48875cf7d53d299db73c58f452",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-28T18:33:11Z",
-  "commit": "b7b4d33",
-  "notes": ["Recupero anche a telefono bloccato: il conto alla rovescia è nella notifica e nella barra in alto", "A fine recupero vibrazione, suono e «Recupero finito · tocca a te» anche se usi un'altra app", "Impostazioni: «AVVISI RECUPERO» con il pulsante PROVA"]
+  "publishedAt": "2026-12-28T19:07:04Z",
+  "commit": "2a2e48e",
+  "notes": ["Impostazioni: tolto il pulsante PROVA"]
 }
