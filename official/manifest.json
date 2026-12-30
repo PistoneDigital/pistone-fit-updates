@@ -1,9 +1,9 @@
 {
-  "version": "1.13.1",
-  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.13.1.zip",
-  "sha256": "9bf20c046117e598cf108be7c1feb8621a810b48875cf7d53d299db73c58f452",
+  "version": "1.13.2",
+  "url": "https://pistonedigital.github.io/pistone-fit-updates/official/bundles/1.13.2.zip",
+  "sha256": "a033c7a67f10029928a28feecb4c0aafc689eb81034d208c0a2a6a2d6f4b76fa",
   "minNative": "1.8.0",
-  "publishedAt": "2026-12-28T19:07:04Z",
-  "commit": "2a2e48e",
-  "notes": ["Impostazioni: tolto il pulsante PROVA"]
+  "publishedAt": "2026-12-30T11:37:54Z",
+  "commit": "9ebcf77",
+  "notes": ["Consigli su presa, regolazioni e postura nel tasto (i) accanto a «Come si fa»", "Sotto ogni serie le ripetizioni dell'ultima volta («era 10»)", "Chest Press: presa neutra, più gentile con la spalla"]
 }
